@@ -27,7 +27,7 @@ const SCHEMA_PATH = "./src/app/infrastructure/db/schema.ts";
 // pg_dump cannot back up a newer server major version. Renovate tracks the
 // PostgreSQL image here as well as the local database image.
 // renovate: datasource=docker depName=postgres
-const PG_IMAGE = "postgres:18.7@sha256:2ea8630df176ad090ec92136dee850397c5af8781e4bcf2e4162593691c61bbc";
+const PG_IMAGE = "postgres:18.7@sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328";
 
 let dbInstance: DrizzleDb | null = null;
 function getOrCreateDb(config: Config): DrizzleDb {
