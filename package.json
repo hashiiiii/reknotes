@@ -15,19 +15,19 @@
     "test": "ENVIRONMENT=test bun test"
   },
   "dependencies": {
-    "3d-force-graph": "^1.80.2",
-    "@aws-sdk/client-s3": "^3.1175.0",
-    "@aws-sdk/lib-storage": "^3.1175.0",
+    "3d-force-graph": "^1.80.3",
+    "@aws-sdk/client-s3": "^3.1181.0",
+    "@aws-sdk/lib-storage": "^3.1181.0",
     "@huggingface/transformers": "^4.3.2",
     "drizzle-kit": "^0.31.11",
     "drizzle-orm": "^0.45.4",
-    "hono": "^4.13.21",
+    "hono": "^4.13.23",
     "hono-rate-limiter": "^0.5.4",
     "htmx.org": "^2.0.11",
-    "liquidjs": "^10.30.1",
-    "postgres": "^4.1.1",
-    "zenn-content-css": "^0.5.15",
-    "zenn-markdown-html": "^0.5.15"
+    "liquidjs": "^10.31.0",
+    "postgres": "^4.2.0",
+    "zenn-content-css": "^0.5.18",
+    "zenn-markdown-html": "^0.5.18"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.8",
